@@ -1,9 +1,5 @@
-# Baregraph
 
-<img width="521" height="399" alt="image" src="https://github.com/user-attachments/assets/908906e4-1f75-429f-ba09-3095fedf3ee9" />
- 
-afficher l'amplitude du son (rms) 
+# Guirlande vélo
 
-<img width="166" height="163" alt="image" src="https://github.com/user-attachments/assets/7e56b3a8-7373-45b7-af70-72d8b8d58120" />
-
+<img width="396" height="390" alt="image" src="https://github.com/user-attachments/assets/f84ecc15-da5a-4b9b-8025-d8915bd123f7" />
 
